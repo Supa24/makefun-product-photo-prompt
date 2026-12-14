@@ -1,17 +1,19 @@
 import os
 
 TEXT = (
-    "FORMULA: Studio product photo of [product + material/color], "
-    "[hero angle: 45 degrees/top-down/front], on [seamless background "
-    "color], [lighting: softbox left + rim light], [surface + one scale "
-    "prop], [lens: 85mm, f/8], ultra-sharp label text, true colors, "
-    "soft natural shadow grounding the product, no hands, no clutter, "
-    "e-commerce hero shot.\n"
-    "EXAMPLE: Studio product photo of a matte sage ceramic mug, "
-    "45-degree hero angle, on a warm cream seamless background, "
-    "softbox left + gentle rim light, on light oak with coffee beans "
-    "for scale, 85mm f/8, ultra-sharp logo, true colors, soft natural "
-    "shadow grounding the mug, no hands, no clutter, e-commerce hero shot."
+    "FORMULA: Studio e-commerce photo of [product, material, color], "
+    "centered, filling 75% of a [1:1/4:5] frame, [angle: "
+    "45-degree/front/top-down], [seamless background color] over "
+    "[surface], [lighting: softbox left, fill right, rim light], "
+    "[one scale prop], [lens: 85mm, f/8], [style: clean "
+    "premium/minimal], tack-sharp label, true colors, soft grounded "
+    "shadow, no hands, duplicates, glare, warped text, or clutter.\n"
+    "EXAMPLE: Studio e-commerce photo of a matte sage ceramic mug, "
+    "centered, filling 75% of a 4:5 frame, 45-degree angle, warm "
+    "cream seamless over light oak, softbox left, fill right, gentle "
+    "rim light, coffee beans for scale, 85mm, f/8, clean premium "
+    "style, tack-sharp logo, true colors, soft grounded shadow, no "
+    "hands, duplicates, glare, warped text, or clutter."
 )
 
 
